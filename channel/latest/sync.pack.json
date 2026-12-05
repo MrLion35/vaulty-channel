@@ -1,12 +1,6 @@
 {
-  "packVersion": 2,
-  "publishedAt": "2026-12-05T09:34:40.222820Z",
-  "entitlements": [
-    {
-      "installId": "A078-14B2-961A-9A35",
-      "status": "active",
-      "tier": "free"
-    }
-  ],
-  "sig": "bXNLchKNmwBEpuA8vfByxIcFO9jhVUBvcUGiBsHDamJzrXF6VvEB9goCIF23AYmILCbZRDRuotfwoIQ7JJiSCw"
+  "packVersion": 1,
+  "publishedAt": "2026-12-05T09:42:28.107003Z",
+  "entitlements": [],
+  "sig": "KtK31rpjS0NO-f5cBCO52en6A0BQyCoToBr5gbXXHAozJa8qLDm9tNKOdehGSMOKCJPdetBhzToR8ssyfCIUCA"
 }
