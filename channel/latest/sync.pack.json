@@ -1,6 +1,14 @@
 {
-  "packVersion": 2,
-  "publishedAt": "2026-12-05T08:47:51.244251Z",
-  "entitlements": [],
-  "sig": "O1jr2Q4frZ4TdHnXm64QRiKdLq0mRIPRblNCGUeAUYG-xgn6loslqQ_ZgiiSb_ZYj4ZW-O8k3SALGX6LsQk4CQ"
+  "packVersion": 3,
+  "publishedAt": "2026-12-05T08:49:50.937391Z",
+  "entitlements": [
+    {
+      "installId": "BA59-8D12-88B5-0B17",
+      "status": "active",
+      "until": "2026-12-14",
+      "tier": "pro",
+      "licenseKey": "VLT1.eyJpZCI6IkJBNTktOEQxMi04OEI1LTBCMTciLCJ1bnRpbCI6IjIwMjYtMTItMTQifQ.afsatQJAgcF6kS3EQCnSmzWctKnlicw0JAhURvWdxAoeG48SxphWz_skT6eQR-dibDIEo__kxVMPW3jP1w_7AQ"
+    }
+  ],
+  "sig": "nnD8974v_NTXMRWKYuRQ334I1x08oWp10ZpiAc7P1-WLZNiw0ImmBojB5G7b6Dwah8AgwAtDNaayJl37GpZFAA"
 }
