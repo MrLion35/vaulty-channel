@@ -1,6 +1,6 @@
 {
-  "packVersion": 5,
-  "publishedAt": "2026-12-05T08:50:31.442538Z",
+  "packVersion": 6,
+  "publishedAt": "2026-12-05T08:57:05.108657Z",
   "entitlements": [
     {
       "installId": "BA59-8D12-88B5-0B17",
@@ -10,5 +10,5 @@
       "licenseKey": "VLT1.eyJpZCI6IkJBNTktOEQxMi04OEI1LTBCMTciLCJ1bnRpbCI6IjIwMjYtMTItMTQifQ.afsatQJAgcF6kS3EQCnSmzWctKnlicw0JAhURvWdxAoeG48SxphWz_skT6eQR-dibDIEo__kxVMPW3jP1w_7AQ"
     }
   ],
-  "sig": "xqq2IVtM_u_vGQu30-7BC1wXjbhNZMlecbz88qoVDLGJ9hNvSduxvWpIrKJdEXIMdqJIrNsyDjBbXa6-WlMbDA"
+  "sig": "WzBptlCA_TiICPx0cs0ERlbPF4Cd4eTl1nG6Vbs5jPIje-T2kVygrTluQMXPmed7V8AqsfulK4OY3wRfOz8YCg"
 }
