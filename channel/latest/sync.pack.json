@@ -1,6 +1,13 @@
 {
-  "packVersion": 1,
-  "publishedAt": "2026-12-06T04:28:36.101889Z",
-  "entitlements": [],
-  "sig": "CW27STibhwhDVhWexvAxxZ2fq_wTEJ0uZnu8WNe0GmUwlB3diz1Nq3X2ZzwSCmMSa3VfRIXbOXtboE4QiXbHAw"
+  "packVersion": 2,
+  "publishedAt": "2026-12-06T04:30:10.023331Z",
+  "entitlements": [
+    {
+      "installId": "",
+      "status": "active",
+      "until": "2027-02-28",
+      "tier": "pro"
+    }
+  ],
+  "sig": "7amj12hRGkEMpcXhMBltm8icD17-8V859867O7ddqwkecIhXmHaAqB8pBn6PlVYrYChP0Z1li0OP5fixukhnAQ"
 }
