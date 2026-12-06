@@ -1,6 +1,6 @@
 {
-  "packVersion": 3,
-  "publishedAt": "2026-12-06T13:30:55.858432Z",
+  "packVersion": 4,
+  "publishedAt": "2026-12-06T13:32:54.413358Z",
   "apk": {
     "versionCode": 1,
     "versionName": "1.0.0",
@@ -8,6 +8,14 @@
     "size": 86750197,
     "downloadUrl": "https://github.com/MrLion35/vaulty-channel/releases/download/v1.0.0%2B1/vaulty-1.apk"
   },
-  "entitlements": [],
-  "sig": "PFTI1rzgYrxb6zMRr5sttrV1Z1ACmKgtjeBzSIHh4CXwDuA1JTzzu2UNDxCk2DHDuLobzkaN-8deGUOJF2LFDQ"
+  "entitlements": [
+    {
+      "installId": "C4FC-BD26-5914-6549",
+      "status": "active",
+      "until": "2026-12-31",
+      "tier": "free",
+      "licenseKey": "VLT1.eyJpZCI6IkM0RkMtQkQyNi01OTE0LTY1NDkiLCJ1bnRpbCI6IjIwMjYtMTItMzEifQ.ktdFRM5feAeUDHKdjoh8bVBKrhcg4kG3N8DCldivq22JFiTrzERlqcpvz4IvIgZvTuDsi6sDjmwUA6bJ7oqxDQ"
+    }
+  ],
+  "sig": "5M3soF6FMQUG15_Nv0_LhzxLxpq6iXa7u2GP6DsfZjJjNIk3nPlFxbrdhP6EB3WY0PQ_4hGj26qI85EgcnmrCw"
 }
