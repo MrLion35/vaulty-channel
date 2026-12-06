@@ -1,6 +1,6 @@
 {
-  "packVersion": 4,
-  "publishedAt": "2026-12-06T13:32:54.413358Z",
+  "packVersion": 5,
+  "publishedAt": "2026-12-06T14:30:34.081862Z",
   "apk": {
     "versionCode": 1,
     "versionName": "1.0.0",
@@ -10,6 +10,13 @@
   },
   "entitlements": [
     {
+      "installId": "5F34-8C75-8B5F-C855",
+      "status": "active",
+      "until": "2027-02-28",
+      "tier": "pro",
+      "licenseKey": "VLT1.eyJpZCI6IjVGMzQtOEM3NS04QjVGLUM4NTUiLCJ1bnRpbCI6IjIwMjctMDItMjgifQ.s_d1lD_pnvmJcQypb09Zlm3eaoJtLXrgQ0zzU1pXieIhzHVFno0TC7BlG1p71uAGwIlu-Px64hsOzoq4HxfCBQ"
+    },
+    {
       "installId": "C4FC-BD26-5914-6549",
       "status": "active",
       "until": "2026-12-31",
@@ -17,5 +24,5 @@
       "licenseKey": "VLT1.eyJpZCI6IkM0RkMtQkQyNi01OTE0LTY1NDkiLCJ1bnRpbCI6IjIwMjYtMTItMzEifQ.ktdFRM5feAeUDHKdjoh8bVBKrhcg4kG3N8DCldivq22JFiTrzERlqcpvz4IvIgZvTuDsi6sDjmwUA6bJ7oqxDQ"
     }
   ],
-  "sig": "5M3soF6FMQUG15_Nv0_LhzxLxpq6iXa7u2GP6DsfZjJjNIk3nPlFxbrdhP6EB3WY0PQ_4hGj26qI85EgcnmrCw"
+  "sig": "o0rN7pdMZzI5I4Fiv139yz0KwJCTorRkSIUb7ywrGArkTrxvtPU5rUUoeryUB0kKhzXR2NDHjVmOcPUU_FRrBQ"
 }
