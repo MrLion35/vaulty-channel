@@ -1,7 +1,14 @@
 {
-  "packVersion": 4,
-  "publishedAt": "2026-12-06T04:32:04.147515Z",
+  "packVersion": 5,
+  "publishedAt": "2026-12-06T08:51:13.488570Z",
   "entitlements": [
+    {
+      "installId": "EEB7-82EA-9351-1F97",
+      "status": "active",
+      "until": "2046-12-31",
+      "tier": "pro",
+      "licenseKey": "VLT1.eyJpZCI6IkVFQjctODJFQS05MzUxLTFGOTciLCJ1bnRpbCI6IjIwNDYtMTItMzEifQ.kNqRyKtrm3UAaMZSc23HP2iKRlGSRQsqgLPzFDMZqJT_bEumqJod7e7aPVtkcEXzmFyb8qFGLg6r5RXEFD6PAA"
+    },
     {
       "installId": "8FD0-D4BF-A451-0EEC",
       "status": "active",
@@ -9,5 +16,5 @@
       "tier": "pro"
     }
   ],
-  "sig": "9DEgortQaaHV3VdkHnkEjPctAfU6wKN3Xoy_UDBNh0BAI5jkICRyKE-3P7rUJ4eq9UiwYAZaSK0wCNGZJgzVAw"
+  "sig": "uOo3cue_H11t1ye9ir8hGslbBilQQZMsQQIvRdOMucrFuIasE2Y1yATaNdk172ZGI9Rurmg_qgoO8aqRes_BDQ"
 }
