@@ -1,6 +1,6 @@
 {
-  "packVersion": 6,
-  "publishedAt": "2026-12-06T09:10:54.077746Z",
+  "packVersion": 7,
+  "publishedAt": "2026-12-06T09:13:54.981118Z",
   "apk": {
     "versionCode": 1,
     "versionName": "1.0.0",
@@ -23,5 +23,5 @@
       "tier": "pro"
     }
   ],
-  "sig": "AC43Hx_pYQuQBIzZ0m4kKG2dVCik1cZ0vFtXqn2UTJaskfaiY0W8WaJBFTD6AWjkLlNFnJZocOvM3VFmDw3IBg"
+  "sig": "TfRf2T9xIgtzmPVKTzxE9dM-oQD1K9pGaODuyf_4TxwiDfJ_ZO3-xMFRPPPIotHUUKhvHpYgX8ljuqci4RCMBQ"
 }
