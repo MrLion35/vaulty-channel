@@ -1,6 +1,6 @@
 {
-  "packVersion": 7,
-  "publishedAt": "2026-12-06T17:17:29.276933Z",
+  "packVersion": 8,
+  "publishedAt": "2026-12-06T17:17:44.713907Z",
   "apk": {
     "versionCode": 2,
     "versionName": "1.0.1",
@@ -31,5 +31,5 @@
       "licenseKey": "VLT1.eyJpZCI6IkM0RkMtQkQyNi01OTE0LTY1NDkiLCJ1bnRpbCI6IjIwMjYtMTItMzEifQ.ktdFRM5feAeUDHKdjoh8bVBKrhcg4kG3N8DCldivq22JFiTrzERlqcpvz4IvIgZvTuDsi6sDjmwUA6bJ7oqxDQ"
     }
   ],
-  "sig": "3deQ97bnZ4caWpLxgXJmPdh1BbMPNgWqzrcCHwsaBprQ9lcmDJZIgDEfHCPxRwMAdzakbefam_bi6qE9K24QAw"
+  "sig": "k_TGiCkagBrAQFy2cr7rPMJirFZ7_IHds4c_oznFCnVnSg6CFpnZGeF-LIDjpf7BNg83TpTnOryYWgfy7ZlqBQ"
 }
