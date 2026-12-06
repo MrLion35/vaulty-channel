@@ -1,13 +1,13 @@
 {
-  "packVersion": 2,
-  "publishedAt": "2026-12-06T04:30:10.023331Z",
+  "packVersion": 3,
+  "publishedAt": "2026-12-06T04:30:27.606308Z",
   "entitlements": [
     {
-      "installId": "",
+      "installId": "8FD0-D4BF-A451-0EEC",
       "status": "active",
       "until": "2027-02-28",
       "tier": "pro"
     }
   ],
-  "sig": "7amj12hRGkEMpcXhMBltm8icD17-8V859867O7ddqwkecIhXmHaAqB8pBn6PlVYrYChP0Z1li0OP5fixukhnAQ"
+  "sig": "ISVdroxKHbj7bR4pO4wU1OlLi9F4Os386jRmb3pfZIQ21SCsMbBYaRjVbSRZkNStQ9nMpAGJF8DzmT6nGyUeBQ"
 }
