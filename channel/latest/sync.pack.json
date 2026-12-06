@@ -1,6 +1,6 @@
 {
-  "packVersion": 3,
-  "publishedAt": "2026-12-06T04:30:27.606308Z",
+  "packVersion": 4,
+  "publishedAt": "2026-12-06T04:32:04.147515Z",
   "entitlements": [
     {
       "installId": "8FD0-D4BF-A451-0EEC",
@@ -9,5 +9,5 @@
       "tier": "pro"
     }
   ],
-  "sig": "ISVdroxKHbj7bR4pO4wU1OlLi9F4Os386jRmb3pfZIQ21SCsMbBYaRjVbSRZkNStQ9nMpAGJF8DzmT6nGyUeBQ"
+  "sig": "9DEgortQaaHV3VdkHnkEjPctAfU6wKN3Xoy_UDBNh0BAI5jkICRyKE-3P7rUJ4eq9UiwYAZaSK0wCNGZJgzVAw"
 }
