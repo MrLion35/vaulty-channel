@@ -1,12 +1,12 @@
 {
-  "packVersion": 7,
-  "publishedAt": "2026-12-06T09:13:54.981118Z",
+  "packVersion": 8,
+  "publishedAt": "2026-12-06T09:23:31.206521Z",
   "apk": {
-    "versionCode": 1,
-    "versionName": "1.0.0",
+    "versionCode": 2,
+    "versionName": "1.0.1",
     "sha256": "e4ec29956edf428b59fcefdcd89ac16d26a73fb9a124dbc088658a634da72ed3",
     "size": 86750369,
-    "downloadUrl": "https://github.com/MrLion35/vaulty-channel/releases/download/v1.0.0%2B1/vaulty-1.apk"
+    "downloadUrl": "https://github.com/MrLion35/vaulty-channel/releases/download/v1.0.1%2B2/vaulty-2.apk"
   },
   "entitlements": [
     {
@@ -23,5 +23,5 @@
       "tier": "pro"
     }
   ],
-  "sig": "TfRf2T9xIgtzmPVKTzxE9dM-oQD1K9pGaODuyf_4TxwiDfJ_ZO3-xMFRPPPIotHUUKhvHpYgX8ljuqci4RCMBQ"
+  "sig": "HqxZ0uyEVFwYWp7eHvpZEDwHbM5sA-GlQ95qPPg-7dUwdZ_0zyQnMEQ4W5i6bfJN3_j9-WZFaq9eff2tZjOjDw"
 }
