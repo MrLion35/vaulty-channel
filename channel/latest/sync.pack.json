@@ -1,6 +1,6 @@
 {
-  "packVersion": 12,
-  "publishedAt": "2026-12-08T18:13:13.162710Z",
+  "packVersion": 15,
+  "publishedAt": "2026-12-08T18:14:25.238399Z",
   "apk": {
     "versionCode": 2,
     "versionName": "1.0.1",
@@ -32,7 +32,7 @@
       "until": "2027-02-28",
       "tier": "pro",
       "licenseKey": "VLT1.eyJpZCI6IjVGMzQtOEM3NS04QjVGLUM4NTUiLCJ1bnRpbCI6IjIwMjctMDItMjgifQ.s_d1lD_pnvmJcQypb09Zlm3eaoJtLXrgQ0zzU1pXieIhzHVFno0TC7BlG1p71uAGwIlu-Px64hsOzoq4HxfCBQ",
-      "name": "5F34-8C75-8B5F-C855",
+      "name": "Ibtisam",
       "source": "unknown",
       "updatedAtMs": 1796753329477
     },
@@ -42,10 +42,10 @@
       "until": "2026-12-31",
       "tier": "free",
       "licenseKey": "VLT1.eyJpZCI6IkM0RkMtQkQyNi01OTE0LTY1NDkiLCJ1bnRpbCI6IjIwMjYtMTItMzEifQ.ktdFRM5feAeUDHKdjoh8bVBKrhcg4kG3N8DCldivq22JFiTrzERlqcpvz4IvIgZvTuDsi6sDjmwUA6bJ7oqxDQ",
-      "name": "C4FC-BD26-5914-6549",
+      "name": "Muhammad Bilal",
       "source": "unknown",
       "updatedAtMs": 1796753329485
     }
   ],
-  "sig": "5Rc34_iig_nfzHdIuaxwKfBH2YtN-nsNUWGRiOfd1tOwi3v7s9iftjVwUjpXHoY494t8jz2L5RiRi2tXQ-dEAw"
+  "sig": "7Zv127-i7NVlxnqDcRsVlFJehmaQsoZW2L1a41b4DJskGxAJgH9MuPhGwgHNCm6TvZ8_BMBHmsoyxYgLAIPUDA"
 }
