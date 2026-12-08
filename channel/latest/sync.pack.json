@@ -1,10 +1,6 @@
 {
   "packVersion": 20,
   "publishedAt": "2026-12-08T18:30:46.954450Z",
-  "apk": {
-  },
-  "windows": {
-  },
   "entitlements": [
     {
       "installId": "5F34-8C75-8B5F-C855",
@@ -17,5 +13,5 @@
       "updatedAtMs": 1796753329477
     }
   ],
-  "sig": "EdTlAKcjvxLiFfM991FHY2k7OGeDk3BwJ3NJ06yMPh_OwSTCe-005EL5jIkSVZU6ZOSl4BBIPKKW0OUeSZzQAw"
+  "sig": "2Q57eaE-qsQz9GZ4IIh0j7r-Ja3vWs7MPkS2OgxTCRBVp_GH8EONAFdztbuRCJbqRgQnKc-UqhzkB_PXqycFAg"
 }
