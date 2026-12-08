@@ -1,6 +1,6 @@
 {
-  "packVersion": 25,
-  "publishedAt": "2026-12-08T19:28:43.251690Z",
+  "packVersion": 26,
+  "publishedAt": "2026-12-08T19:31:42.827925Z",
   "apk": {
     "versionCode": 2,
     "versionName": "1.0.2",
@@ -25,7 +25,17 @@
       "name": "Ibtisam",
       "source": "unknown",
       "updatedAtMs": 1796753329477
+    },
+    {
+      "installId": "0CEA-CFAE-0B9F-B7DD",
+      "status": "active",
+      "until": "2026-12-31",
+      "tier": "free",
+      "licenseKey": "VLT1.eyJpZCI6IjBDRUEtQ0ZBRS0wQjlGLUI3REQiLCJ1bnRpbCI6IjIwMjYtMTItMzEifQ.RHnI9N4sPvVIu4kMcv8F0KrObe2BSI1RYKAE8Xs9QtTrQIGRnJLHtylTbuloTlfgXTrL3US1jfH35XF-x2GpCg",
+      "name": "Muhammad Bilal Phone",
+      "source": "phone",
+      "updatedAtMs": 1796758301518
     }
   ],
-  "sig": "s_Y8ja2ycSPc2Gj70N5_rpIvef2I553nzUQwPxOYp7jB5HJnagSLlUh_g7HSosnLdCyiJUOpZvaQn9ZAj1E5DQ"
+  "sig": "krAyI0bSRb4ivEmBUwrDiA9xZmQXwTSnyl7Nv08SP33LH8jJfiqj8X-_WOqWdPXizg1HQZ0Bdv8ch6IfgsqAAQ"
 }
