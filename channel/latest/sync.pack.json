@@ -1,6 +1,6 @@
 {
-  "packVersion": 19,
-  "publishedAt": "2026-12-08T18:18:22.885286Z",
+  "packVersion": 20,
+  "publishedAt": "2026-12-08T18:30:46.954450Z",
   "apk": {
     "versionCode": 2,
     "versionName": "1.0.1",
@@ -27,5 +27,5 @@
       "updatedAtMs": 1796753329477
     }
   ],
-  "sig": "ulxPgZZv-PqoKIZ6WbJ6xDBFrzDktAMLOHrsqWW0TPrq0erG4inL-M9EsPtyBqrlGHzfxaUhfqy95lT1FNP2Dg"
+  "sig": "EdTlAKcjvxLiFfM991FHY2k7OGeDk3BwJ3NJ06yMPh_OwSTCe-005EL5jIkSVZU6ZOSl4BBIPKKW0OUeSZzQAw"
 }
