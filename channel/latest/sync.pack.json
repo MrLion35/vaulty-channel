@@ -17,16 +17,6 @@
   },
   "entitlements": [
     {
-      "installId": "28D4-0B0B-5AE5-C11A",
-      "status": "active",
-      "until": "2026-12-31",
-      "tier": "free",
-      "licenseKey": "VLT1.eyJpZCI6IjI4RDQtMEIwQi01QUU1LUMxMUEiLCJ1bnRpbCI6IjIwMjYtMTItMzEifQ.MC1RMiR3_Gs0qq0GlWjfgF5Wc6sI-WVi0mYHa9LZongsveI6zSFJ4Ry8LwwD21nRqqUccCo6PZTxbZSXnG7nBw",
-      "name": "28D4-0B0B-5AE5-C11A",
-      "source": "unknown",
-      "updatedAtMs": 1796753329492
-    },
-    {
       "installId": "5F34-8C75-8B5F-C855",
       "status": "active",
       "until": "2027-02-28",
@@ -35,16 +25,6 @@
       "name": "Ibtisam",
       "source": "unknown",
       "updatedAtMs": 1796753329477
-    },
-    {
-      "installId": "C4FC-BD26-5914-6549",
-      "status": "active",
-      "until": "2026-12-31",
-      "tier": "free",
-      "licenseKey": "VLT1.eyJpZCI6IkM0RkMtQkQyNi01OTE0LTY1NDkiLCJ1bnRpbCI6IjIwMjYtMTItMzEifQ.ktdFRM5feAeUDHKdjoh8bVBKrhcg4kG3N8DCldivq22JFiTrzERlqcpvz4IvIgZvTuDsi6sDjmwUA6bJ7oqxDQ",
-      "name": "Muhammad Bilal",
-      "source": "unknown",
-      "updatedAtMs": 1796753329485
     }
   ],
   "sig": "ulxPgZZv-PqoKIZ6WbJ6xDBFrzDktAMLOHrsqWW0TPrq0erG4inL-M9EsPtyBqrlGHzfxaUhfqy95lT1FNP2Dg"
