@@ -1,42 +1,6 @@
 {
-  "packVersion": 9,
-  "publishedAt": "2026-12-07T15:44:19.552544Z",
-  "apk": {
-    "versionCode": 2,
-    "versionName": "1.0.1",
-    "sha256": "378757243a6d96bb104669d9d15af784750a60b2483801abb5e39b952983f6a3",
-    "size": 86750201,
-    "downloadUrl": "https://github.com/MrLion35/vaulty-channel/releases/download/v1.0.1%2B2/vaulty-2.apk"
-  },
-  "windows": {
-    "versionCode": 1,
-    "versionName": "1.0.0",
-    "sha256": "51ad2650ef998a5c25a19f36dac47c03a170871cac58f3ef1d799289cadbcc66",
-    "size": 11501428,
-    "downloadUrl": "https://github.com/MrLion35/vaulty-channel/releases/download/desktop-v1.0.0%2B1/vaulty-desktop-1.exe"
-  },
-  "entitlements": [
-    {
-      "installId": "5F34-8C75-8B5F-C855",
-      "status": "active",
-      "until": "2027-02-28",
-      "tier": "pro",
-      "licenseKey": "VLT1.eyJpZCI6IjVGMzQtOEM3NS04QjVGLUM4NTUiLCJ1bnRpbCI6IjIwMjctMDItMjgifQ.s_d1lD_pnvmJcQypb09Zlm3eaoJtLXrgQ0zzU1pXieIhzHVFno0TC7BlG1p71uAGwIlu-Px64hsOzoq4HxfCBQ"
-    },
-    {
-      "installId": "C4FC-BD26-5914-6549",
-      "status": "active",
-      "until": "2026-12-31",
-      "tier": "free",
-      "licenseKey": "VLT1.eyJpZCI6IkM0RkMtQkQyNi01OTE0LTY1NDkiLCJ1bnRpbCI6IjIwMjYtMTItMzEifQ.ktdFRM5feAeUDHKdjoh8bVBKrhcg4kG3N8DCldivq22JFiTrzERlqcpvz4IvIgZvTuDsi6sDjmwUA6bJ7oqxDQ"
-    },
-    {
-      "installId": "28D4-0B0B-5AE5-C11A",
-      "status": "active",
-      "until": "2026-12-31",
-      "tier": "free",
-      "licenseKey": "VLT1.eyJpZCI6IjI4RDQtMEIwQi01QUU1LUMxMUEiLCJ1bnRpbCI6IjIwMjYtMTItMzEifQ.MC1RMiR3_Gs0qq0GlWjfgF5Wc6sI-WVi0mYHa9LZongsveI6zSFJ4Ry8LwwD21nRqqUccCo6PZTxbZSXnG7nBw"
-    }
-  ],
-  "sig": "sX2602DRLp3fvb1BGR9vYlv9VBtMZBRnRNZGXDfmMOzZgO4Se9qlGhOS32b0kiXcelS4Zp3gJkGJR_K30FNDDg"
+  "packVersion": 1,
+  "publishedAt": "2026-12-08T17:22:05.557270Z",
+  "entitlements": [],
+  "sig": "tX-cIjcQn8KRh8GkBrt96lGdu1kBkHQGbcpDwyIaZkGtceSad6MihI5QuNn7wcNCpYdy_CszVkNWnEV5VDbdCg"
 }
