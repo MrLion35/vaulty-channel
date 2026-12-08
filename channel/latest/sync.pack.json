@@ -1,6 +1,6 @@
 {
-  "packVersion": 11,
-  "publishedAt": "2026-12-08T18:12:40.233376Z",
+  "packVersion": 12,
+  "publishedAt": "2026-12-08T18:12:47.611526Z",
   "apk": {
     "versionCode": 2,
     "versionName": "1.0.1",
@@ -16,6 +16,16 @@
     "downloadUrl": "https://github.com/MrLion35/vaulty-channel/releases/download/desktop-v1.0.0%2B1/vaulty-desktop-1.exe"
   },
   "entitlements": [
+    {
+      "installId": "28D4-0B0B-5AE5-C11A",
+      "status": "active",
+      "until": "2026-12-31",
+      "tier": "free",
+      "licenseKey": "VLT1.eyJpZCI6IjI4RDQtMEIwQi01QUU1LUMxMUEiLCJ1bnRpbCI6IjIwMjYtMTItMzEifQ.MC1RMiR3_Gs0qq0GlWjfgF5Wc6sI-WVi0mYHa9LZongsveI6zSFJ4Ry8LwwD21nRqqUccCo6PZTxbZSXnG7nBw",
+      "name": "28D4-0B0B-5AE5-C11A",
+      "source": "unknown",
+      "updatedAtMs": 1796753567552
+    },
     {
       "installId": "5F34-8C75-8B5F-C855",
       "status": "active",
@@ -35,17 +45,7 @@
       "name": "Muhammad Bilal",
       "source": "unknown",
       "updatedAtMs": 1796563974399
-    },
-    {
-      "installId": "28D4-0B0B-5AE5-C11A",
-      "status": "active",
-      "until": "2026-12-31",
-      "tier": "free",
-      "licenseKey": "VLT1.eyJpZCI6IjI4RDQtMEIwQi01QUU1LUMxMUEiLCJ1bnRpbCI6IjIwMjYtMTItMzEifQ.MC1RMiR3_Gs0qq0GlWjfgF5Wc6sI-WVi0mYHa9LZongsveI6zSFJ4Ry8LwwD21nRqqUccCo6PZTxbZSXnG7nBw",
-      "name": "Muhammad Bilal Desktop",
-      "source": "unknown",
-      "updatedAtMs": 1796658259527
     }
   ],
-  "sig": "lc7C2UPkRNK6XMsCGHtUPZxsE_OrZYOJSAHJa1EiD4r5FagzMvLsTfFxBRmc3kflk-qGooTPRofQhd21TXx5AA"
+  "sig": "NcXgYzcnUhypGVH-ijfCk4nwGk8eTtgERLoscgkCyh48NGpMoop3SMKaGmErPDgB9mVXtyIq36uki95ZFP4fCA"
 }
