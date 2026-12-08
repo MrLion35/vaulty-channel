@@ -1,6 +1,6 @@
 {
-  "packVersion": 14,
-  "publishedAt": "2026-12-08T18:12:58.808854Z",
+  "packVersion": 12,
+  "publishedAt": "2026-12-08T18:13:13.162710Z",
   "apk": {
     "versionCode": 2,
     "versionName": "1.0.1",
@@ -24,7 +24,7 @@
       "licenseKey": "VLT1.eyJpZCI6IjI4RDQtMEIwQi01QUU1LUMxMUEiLCJ1bnRpbCI6IjIwMjYtMTItMzEifQ.MC1RMiR3_Gs0qq0GlWjfgF5Wc6sI-WVi0mYHa9LZongsveI6zSFJ4Ry8LwwD21nRqqUccCo6PZTxbZSXnG7nBw",
       "name": "28D4-0B0B-5AE5-C11A",
       "source": "unknown",
-      "updatedAtMs": 1796753578781
+      "updatedAtMs": 1796753329492
     },
     {
       "installId": "5F34-8C75-8B5F-C855",
@@ -32,9 +32,9 @@
       "until": "2027-02-28",
       "tier": "pro",
       "licenseKey": "VLT1.eyJpZCI6IjVGMzQtOEM3NS04QjVGLUM4NTUiLCJ1bnRpbCI6IjIwMjctMDItMjgifQ.s_d1lD_pnvmJcQypb09Zlm3eaoJtLXrgQ0zzU1pXieIhzHVFno0TC7BlG1p71uAGwIlu-Px64hsOzoq4HxfCBQ",
-      "name": "Ibtisam",
+      "name": "5F34-8C75-8B5F-C855",
       "source": "unknown",
-      "updatedAtMs": 1796567434058
+      "updatedAtMs": 1796753329477
     },
     {
       "installId": "C4FC-BD26-5914-6549",
@@ -42,10 +42,10 @@
       "until": "2026-12-31",
       "tier": "free",
       "licenseKey": "VLT1.eyJpZCI6IkM0RkMtQkQyNi01OTE0LTY1NDkiLCJ1bnRpbCI6IjIwMjYtMTItMzEifQ.ktdFRM5feAeUDHKdjoh8bVBKrhcg4kG3N8DCldivq22JFiTrzERlqcpvz4IvIgZvTuDsi6sDjmwUA6bJ7oqxDQ",
-      "name": "Muhammad Bilal",
+      "name": "C4FC-BD26-5914-6549",
       "source": "unknown",
-      "updatedAtMs": 1796563974399
+      "updatedAtMs": 1796753329485
     }
   ],
-  "sig": "IBDS88NPyYRBQ4VqMBlRhrOaawraq-eCZASaaTNhrgIY_laVpBb9UR-fmS6T2opHaJ04TgqqgB1daBpBUiJmAA"
+  "sig": "5Rc34_iig_nfzHdIuaxwKfBH2YtN-nsNUWGRiOfd1tOwi3v7s9iftjVwUjpXHoY494t8jz2L5RiRi2tXQ-dEAw"
 }
