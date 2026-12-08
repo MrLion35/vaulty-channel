@@ -1,12 +1,19 @@
 {
-  "packVersion": 24,
-  "publishedAt": "2026-12-08T19:28:32.565430Z",
+  "packVersion": 25,
+  "publishedAt": "2026-12-08T19:28:43.251690Z",
   "apk": {
     "versionCode": 2,
     "versionName": "1.0.2",
     "sha256": "0f98a627792164d3ed49ee34f65b91628058047a1b2a78893ce4de995db0d655",
     "size": 82605377,
     "downloadUrl": "https://github.com/MrLion35/vaulty-channel/releases/download/v1.0.2%2B2/vaulty-2.apk"
+  },
+  "windows": {
+    "versionCode": 1,
+    "versionName": "1.0.0",
+    "sha256": "c5fb4e353b7067ca9bab8a719046f560398e5f48760f5ecafaed08052f4c8984",
+    "size": 12564911,
+    "downloadUrl": "https://github.com/MrLion35/vaulty-channel/releases/download/desktop-v1.0.0%2B1/vaulty-desktop-1.exe"
   },
   "entitlements": [
     {
@@ -20,5 +27,5 @@
       "updatedAtMs": 1796753329477
     }
   ],
-  "sig": "5jts9a8x_g4CJWm17I9Ya6G__WVYWeFIKjs5XawBseWNfy5638-6N_LFurTn4YXKzriz98xOq5gmTBDAwwvYCw"
+  "sig": "s_Y8ja2ycSPc2Gj70N5_rpIvef2I553nzUQwPxOYp7jB5HJnagSLlUh_g7HSosnLdCyiJUOpZvaQn9ZAj1E5DQ"
 }
