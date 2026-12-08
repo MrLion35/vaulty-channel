@@ -1,6 +1,6 @@
 {
-  "packVersion": 20,
-  "publishedAt": "2026-12-08T18:30:46.954450Z",
+  "packVersion": 21,
+  "publishedAt": "2026-12-08T19:27:30.886542Z",
   "entitlements": [
     {
       "installId": "5F34-8C75-8B5F-C855",
@@ -13,5 +13,5 @@
       "updatedAtMs": 1796753329477
     }
   ],
-  "sig": "2Q57eaE-qsQz9GZ4IIh0j7r-Ja3vWs7MPkS2OgxTCRBVp_GH8EONAFdztbuRCJbqRgQnKc-UqhzkB_PXqycFAg"
+  "sig": "pP_1Lk1ciH16hX3VrU27qvaDSsoZRTYrAdwrVVyvt9f3Sm9NkfOMEB90QPGdSXgMHkQ9B0G9ALvf2TWwy4bIDQ"
 }
