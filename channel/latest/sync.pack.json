@@ -1,6 +1,6 @@
 {
-  "packVersion": 10,
-  "publishedAt": "2026-12-08T17:25:04.380646Z",
+  "packVersion": 11,
+  "publishedAt": "2026-12-08T18:08:49.535923Z",
   "apk": {
     "versionCode": 2,
     "versionName": "1.0.1",
@@ -17,26 +17,35 @@
   },
   "entitlements": [
     {
+      "installId": "28D4-0B0B-5AE5-C11A",
+      "status": "active",
+      "until": "2026-12-31",
+      "tier": "free",
+      "licenseKey": "VLT1.eyJpZCI6IjI4RDQtMEIwQi01QUU1LUMxMUEiLCJ1bnRpbCI6IjIwMjYtMTItMzEifQ.MC1RMiR3_Gs0qq0GlWjfgF5Wc6sI-WVi0mYHa9LZongsveI6zSFJ4Ry8LwwD21nRqqUccCo6PZTxbZSXnG7nBw",
+      "name": "28D4-0B0B-5AE5-C11A",
+      "source": "unknown",
+      "updatedAtMs": 1796753329492
+    },
+    {
       "installId": "5F34-8C75-8B5F-C855",
       "status": "active",
       "until": "2027-02-28",
       "tier": "pro",
-      "licenseKey": "VLT1.eyJpZCI6IjVGMzQtOEM3NS04QjVGLUM4NTUiLCJ1bnRpbCI6IjIwMjctMDItMjgifQ.s_d1lD_pnvmJcQypb09Zlm3eaoJtLXrgQ0zzU1pXieIhzHVFno0TC7BlG1p71uAGwIlu-Px64hsOzoq4HxfCBQ"
+      "licenseKey": "VLT1.eyJpZCI6IjVGMzQtOEM3NS04QjVGLUM4NTUiLCJ1bnRpbCI6IjIwMjctMDItMjgifQ.s_d1lD_pnvmJcQypb09Zlm3eaoJtLXrgQ0zzU1pXieIhzHVFno0TC7BlG1p71uAGwIlu-Px64hsOzoq4HxfCBQ",
+      "name": "5F34-8C75-8B5F-C855",
+      "source": "unknown",
+      "updatedAtMs": 1796753329477
     },
     {
       "installId": "C4FC-BD26-5914-6549",
       "status": "active",
       "until": "2026-12-31",
       "tier": "free",
-      "licenseKey": "VLT1.eyJpZCI6IkM0RkMtQkQyNi01OTE0LTY1NDkiLCJ1bnRpbCI6IjIwMjYtMTItMzEifQ.ktdFRM5feAeUDHKdjoh8bVBKrhcg4kG3N8DCldivq22JFiTrzERlqcpvz4IvIgZvTuDsi6sDjmwUA6bJ7oqxDQ"
-    },
-    {
-      "installId": "28D4-0B0B-5AE5-C11A",
-      "status": "active",
-      "until": "2026-12-31",
-      "tier": "free",
-      "licenseKey": "VLT1.eyJpZCI6IjI4RDQtMEIwQi01QUU1LUMxMUEiLCJ1bnRpbCI6IjIwMjYtMTItMzEifQ.MC1RMiR3_Gs0qq0GlWjfgF5Wc6sI-WVi0mYHa9LZongsveI6zSFJ4Ry8LwwD21nRqqUccCo6PZTxbZSXnG7nBw"
+      "licenseKey": "VLT1.eyJpZCI6IkM0RkMtQkQyNi01OTE0LTY1NDkiLCJ1bnRpbCI6IjIwMjYtMTItMzEifQ.ktdFRM5feAeUDHKdjoh8bVBKrhcg4kG3N8DCldivq22JFiTrzERlqcpvz4IvIgZvTuDsi6sDjmwUA6bJ7oqxDQ",
+      "name": "C4FC-BD26-5914-6549",
+      "source": "unknown",
+      "updatedAtMs": 1796753329485
     }
   ],
-  "sig": "SJZ6mQ27GG0WLr0nqjGJoKdabvJKAY3fVCULwrwA5TadZJMs5WrrMrwpCECPr_1ZzeJ5sLDNh431eN9K9mTlAQ"
+  "sig": "GKqHwbSnKl7v7o7wVjfkRz0hwvo7ftFPeSBc_KzPWqFv6nqDU8RQhggL9IS-XuDCydPhzevXc98kjAg6piohBw"
 }
