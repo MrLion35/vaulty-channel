@@ -1,0 +1,3 @@
+# GitHub always attaches Source code zip/tar to Releases; export-ignore
+# empties those archives so only APK / .exe assets matter.
+* export-ignore
