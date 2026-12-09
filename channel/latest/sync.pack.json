@@ -1,6 +1,6 @@
 {
-  "packVersion": 26,
-  "publishedAt": "2026-12-08T19:31:42.827925Z",
+  "packVersion": 27,
+  "publishedAt": "2026-12-09T03:19:24.950029Z",
   "apk": {
     "versionCode": 2,
     "versionName": "1.0.2",
@@ -27,6 +27,16 @@
       "updatedAtMs": 1796753329477
     },
     {
+      "installId": "AC4D-97B1-7CC5-B5C3",
+      "status": "active",
+      "until": "2026-12-31",
+      "tier": "free",
+      "licenseKey": "VLT1.eyJpZCI6IkFDNEQtOTdCMS03Q0M1LUI1QzMiLCJ1bnRpbCI6IjIwMjYtMTItMzEifQ.Nmrxqq1DE8zU8uI4tVaBOyvuRCf0hxWgjsmoLcd39QIdZXGxJB-PI6za1YHcWuLOLB6z-RiI1vpuV-cpk857DA",
+      "name": "Muhammad Bilal Phone",
+      "source": "phone",
+      "updatedAtMs": 1796786363493
+    },
+    {
       "installId": "0CEA-CFAE-0B9F-B7DD",
       "status": "active",
       "until": "2026-12-31",
@@ -37,5 +47,5 @@
       "updatedAtMs": 1796758301518
     }
   ],
-  "sig": "krAyI0bSRb4ivEmBUwrDiA9xZmQXwTSnyl7Nv08SP33LH8jJfiqj8X-_WOqWdPXizg1HQZ0Bdv8ch6IfgsqAAQ"
+  "sig": "2XRpntu0iNHnxlB5qNHrumY4JrVrVjnypZ_9n9R3venxXr4g1DXpjTYSrJ4_ilkJbHkZ21WR9RO7jsXYVpDxBQ"
 }
